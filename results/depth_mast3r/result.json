@@ -1,0 +1,34 @@
+{
+  "model": "depth_mast3r",
+  "group": "DEPTH",
+  "stage": "S-infer",
+  "metric": "delta1_medscaled_KITTI5k",
+  "value": 0.8626594795283578,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.3848
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 18:17:24",
+  "extra": {
+    "item": "MASt3R",
+    "hf": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "split": "all image_2",
+    "images": 200,
+    "invalid_images": 0,
+    "inverted_images": 0,
+    "sec_per_image": 0.132,
+    "absrel": 0.1214,
+    "d1": 0.8627,
+    "const_d1": 0.2848,
+    "absrel_metric": 0.6042,
+    "peak_vram_gb": 2.81,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.092,
+  "end": "2026-12-17 18:22:56"
+}
